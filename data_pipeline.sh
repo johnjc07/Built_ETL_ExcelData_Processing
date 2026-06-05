@@ -69,6 +69,22 @@ try:
   # printing last 5 rows
 
   print("Last 5 rows : \n " , df_Read_Excel.tail())
+
+  # filtering rows
+  
+  Segment_Midmarket = df_Read_Excel[df_Read_Excel['Segment'] == 'Midmarket']
+
+  print(Segment_Midmarket)
+
+  # Sorting rows asc and desc
+  
+  Sort_Values_Gross_Sales = df_Read_Excel.sort_values(by='Gross Sales')
+
+  Sort_Values_Gross_Sales_Desc = df_Read_Excel.sort_values(by='Gross Sales', ascending = False)
+
+  print(Sort_Values_Gross_Sales)
+ 
+  print(Sort_Values_Gross_Sales_Desc)
   
   # exporting the  data to csv path that is defined in bash
   
